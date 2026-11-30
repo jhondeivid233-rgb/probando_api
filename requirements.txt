@@ -1,0 +1,3 @@
+fastapi
+uvicrn
+pydantic
