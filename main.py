@@ -200,3 +200,16 @@ def consultar_usuario(email: str = Depends(verificar_token)):
         raise HTTPException(404, "Usuario no encontrado")
 
     return usuario
+
+# =====================================
+# ENDPOINT 4: DESARROLLADOR
+# =====================================
+
+@app.get("/desarrollado")
+def desarrollado():
+
+    return {
+        "autor": "Desarrollado por Jhon Deivid Chua Cuenta"
+    }
+
+
