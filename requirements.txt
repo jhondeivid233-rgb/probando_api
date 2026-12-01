@@ -1,3 +1,5 @@
 fastapi
-uvicrn
-pydantic
+uvicorn
+pymysql
+python-dotenv
+PyJWT
